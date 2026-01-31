@@ -1,0 +1,17 @@
+{
+  "name": "CHIKU'S Planner",
+  "short_name": "CHIKU",
+  "description": "Minimalist Daily Planner for Students",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#A668A6",
+  "theme_color": "#252525",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3652/3652191.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
